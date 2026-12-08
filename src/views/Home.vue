@@ -3,15 +3,12 @@
     <section class="hero container">
       <div class="hero-copy">
         <span class="eyebrow">Creator. Explorer. Engineer.</span>
-        <h1>
-          I build <span class="highlight">secure</span>, full&#8209;stack software — from the interface to the cloud.
-        </h1>
         <p class="lede">
           Hi, I'm Kevin Hunte. A security&#8209;conscious full&#8209;stack developer who is language and cloud
           agnostic, with an M.S. in Cybersecurity and CompTIA Security+.
         </p>
         <div class="btn-row">
-          <router-link to="/services" class="btn btn-primary">Hire me for a project →</router-link>
+          <router-link to="/services" class="btn btn-primary">Contact me for a project or fulltime role →</router-link>
           <a href="#work" class="btn">See my work</a>
         </div>
       </div>
@@ -88,7 +85,7 @@ import { GITHUB_URL, LINKEDIN_URL } from '../constants'
 
 const projects: Project[] = projectData
 
-const toolkit = ['AWS', 'React', 'React Native', 'Node / Express', 'Python', 'Secure SDLC', 'Algorithms']
+const toolkit = ['AWS', 'React', 'React Native', 'Node / Express', 'Python', 'PHP', 'Java', 'Algorithms']
 
 const credentials = [
   { date: 'Dec 2021', title: 'M.S. in Cybersecurity', detail: 'New York Institute of Technology' },

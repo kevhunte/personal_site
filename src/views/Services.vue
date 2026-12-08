@@ -2,7 +2,6 @@
   <div>
     <section class="hero container">
       <span class="eyebrow">Freelance development</span>
-      <h1>Software built right the first time, and built to stay <span class="highlight">secure</span>.</h1>
       <p class="lede">
         Whether you need a storefront that converts, an API that scales, or both working together, you get one
         engineer who owns it end to end, with security built in from day one.
