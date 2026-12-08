@@ -2,14 +2,23 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <meta name="description" content="Creator. Explorer. Engineer."/>
+    <meta name="description" content="Kevin Hunte: security-conscious full-stack engineer. Creator. Explorer. Engineer."/>
 
     <link rel="icon" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+    <script>
+      (function () {
+        var saved = localStorage.getItem('theme');
+        var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
     <title>Kevin Hunte - Software Engineer</title>
-    <script type="module" crossorigin src="/assets/index-c4a3f9af.js"></script>
-    <link rel="stylesheet" href="/assets/index-5c21b334.css">
+    <script type="module" crossorigin src="/assets/index-f0ec7475.js"></script>
+    <link rel="stylesheet" href="/assets/index-f8b54583.css">
   </head>
   <body>
     <noscript>
@@ -17,6 +26,5 @@
     </noscript>
     <div id="app"></div>
     
-    <!-- built files will be auto injected -->
   </body>
 </html>
